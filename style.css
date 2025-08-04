@@ -1,0 +1,355 @@
+/* ----------------------------------------- General -------------------*/
+:root {
+  /* Set root font size to 62.5% so that 1rem = 10px */
+  font-size: 62.5%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #fdfdfd;
+  color: #333;
+  /* Default font size is now 1.6rem, which equals 16px */
+  font-size: 1.6rem;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ----------------------------------------- Navigation Styles (No JavaScript) -------------------*/
+nav {
+  background: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+  padding: 0.8rem 0;
+}
+
+.nav-center {
+  width: 90%;
+  max-width: 1170px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.nav-header {
+  padding: 0.8rem 0;
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 2.4rem;
+  color: #a44060;
+}
+
+.links {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.links a {
+  color: #333;
+  font-size: 1.7rem;
+  text-transform: capitalize;
+  letter-spacing: 0.1rem;
+  display: block;
+  padding: 1.2rem 1.6rem;
+  transition: all 0.3s linear;
+}
+
+/* --- CSS-only Toggle Logic --- */
+.nav-toggle-checkbox {
+  display: none;
+}
+
+.nav-toggle-label {
+  font-size: 2.4rem;
+  color: #a44060;
+  cursor: pointer;
+}
+
+.links {
+  width: 100%;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-in-out;
+}
+
+.nav-toggle-checkbox:checked ~ .links {
+  max-height: 32rem;
+}
+
+/* ----------------------------------------- Header -------------------*/
+header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  padding: 3.2rem 0;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+}
+
+h1 {
+  font-size: 4rem;
+  color: #a44060;
+  text-transform: uppercase;
+}
+
+.text-1 {
+  font-size: 3.5rem;
+  color: #e04d01;
+  margin-top: 1.6rem;
+}
+h2 {
+  font-size: 4rem;
+  color: #14972e;
+  margin-top: 1.6rem;
+}
+
+/* ----------------------------------------- About Us Section -------------------*/
+.about-us {
+  padding: 4.8rem 0;
+  text-align: center;
+}
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.about-content h2 {
+  color: #a44060;
+}
+.about-content .underline {
+  margin: 0 auto 3.2rem auto;
+}
+.about-content p {
+  font-size: 1.8rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* ----------------------------------------- Main Content -------------------*/
+.our-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3.2rem;
+}
+
+.underline {
+  height: 0.4rem;
+  width: 12.8rem;
+  background-color: rgb(204, 40, 40);
+  margin-top: 0.8rem;
+}
+
+.dishes {
+  margin-top: 3.2rem;
+  padding-bottom: 1.6rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3.2rem;
+}
+
+.food {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 1.6rem;
+  padding: 1.6rem;
+  box-shadow: 0 0.4rem 1.5rem rgba(0, 0, 0, 0.08);
+  background-color: #fff;
+}
+
+.img-food {
+  border-radius: 1.6rem;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  margin-bottom: 1.6rem;
+}
+
+.name {
+  font-size: 2.7rem;
+  padding: 0.8rem 0;
+  color: #0f42a2;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.food-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.6rem;
+  padding: 0 0.8rem;
+}
+
+span {
+  font-size: 2.9rem;
+  font-weight: 600;
+  color: #e40d01;
+}
+
+.buy {
+  background-color: #e40d01;
+  color: white;
+  padding: 1.3rem 2.4rem;
+  font-size: 1.8rem;
+  border-radius: 1.1rem;
+  border: none;
+}
+
+/* ----------------------------------------- Footer -------------------*/
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 4.8rem;
+  padding-top: 3.2rem;
+  border-top: 1px solid #eee;
+}
+
+.footer-content {
+  padding: 3.2rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4rem;
+  width: 100%;
+}
+
+.contact-info,
+.social-media {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.footer-content h3 {
+  font-size: 2.4rem;
+  color: rgb(53, 53, 148);
+}
+
+#social-media {
+  display: flex;
+  gap: 3.2rem;
+}
+
+.phone,
+.email {
+  font-weight: 700;
+}
+
+.footer {
+  padding: 3.2rem 0;
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+/* ----------------------------------------- Hover Effects -------------------*/
+.img-food:hover,
+.buy:hover,
+.fa:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+  transition: all 0.3s ease;
+}
+
+/* ----------------------------------------- Media Queries for Responsiveness -------------------*/
+@media screen and (min-width: 800px) {
+  /* --- Nav Changes --- */
+  .nav-toggle-label {
+    display: none;
+  }
+  .nav-center {
+    flex-wrap: nowrap;
+  }
+  .links {
+    width: auto;
+    max-height: none;
+    display: flex;
+    overflow: visible;
+  }
+  .links a {
+    padding: 0.8rem 1.6rem;
+    margin: 0 0.8rem;
+  }
+  .links a:hover {
+    padding-left: 1.6rem;
+    background: transparent;
+    border-bottom: 2px solid #f8d7e4;
+  }
+
+  /* --- General Layout Changes --- */
+  .container {
+    width: 85%;
+  }
+  h1 {
+    font-size: 4.8rem;
+  }
+  .text-1 {
+    font-size: 4rem;
+  }
+  .text-2 {
+    font-size: 1.9rem;
+  }
+  h2 {
+    font-size: 4.8rem;
+  }
+  .name {
+    font-size: 3.2rem;
+  }
+  span {
+    font-size: 3.2rem;
+  }
+  .buy {
+    font-size: 1.9rem;
+  }
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+@media (min-width: 1024px) {
+  .logo {
+    width: 250px;
+  }
+  .text-1 {
+    font-size: 4.8rem;
+  }
+}
